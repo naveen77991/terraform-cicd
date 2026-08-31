@@ -4,6 +4,6 @@ resource "aws_instance" "virginia" {
     instance_type = "t3.micro"
 
     tags = {
-        Name = "hello"
+        Name = "hello-2"
     }
 }
